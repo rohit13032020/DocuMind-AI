@@ -1,0 +1,23 @@
+# Core LangChain Packages
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Document Loaders (PDF)
+pypdf
+
+# Vector Database
+chromadb
+langchain-chroma
+
+# Embeddings (Local HuggingFace)
+sentence-transformers
+langchain-huggingface
+
+# LLM Providers (Mistral + Groq as backup)
+langchain-mistralai
+langchain-groq
+
+# Environment Variables
+python-dotenv

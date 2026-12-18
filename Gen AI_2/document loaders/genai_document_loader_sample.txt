@@ -1,0 +1,63 @@
+Introduction to Generative AI and LangChain
+
+1.  What is Generative AI? Generative AI is a type of artificial
+    intelligence that can create new content, such as text, images,
+    audio, video, and code. It learns patterns from large datasets and
+    uses those patterns to generate responses to user instructions.
+
+2.  What is a Large Language Model? A Large Language Model (LLM) is an
+    AI model trained on large amounts of text. It can understand and
+    generate human-like language. Common tasks include answering
+    questions, summarizing documents, translating text, and helping with
+    programming.
+
+3.  What is LangChain? LangChain is a framework for building
+    applications powered by language models. It provides components for
+    connecting models to prompts, documents, tools, and external data
+    sources.
+
+4.  What is a Document Loader? A document loader imports information
+    from a source file into a LangChain application. Different loaders
+    can read formats such as plain text, PDF, HTML, and Word documents.
+    A loader commonly returns Document objects containing page content
+    and metadata.
+
+5.  What is a Document object? A LangChain Document object usually
+    contains page_content, which stores the text, and metadata, which
+    stores information about the source. For example, metadata may
+    include a file path, page number, or document title.
+
+6.  What is Text Splitting? Text splitting divides long documents into
+    smaller chunks. Chunking helps language-model applications process
+    large files within context limits and retrieve relevant passages.
+    Chunk size and overlap should be selected based on the content and
+    use case.
+
+7.  What are Embeddings? Embeddings are numerical representations of
+    text. Texts with similar meanings often have vectors that are close
+    together in an embedding space. Embeddings are commonly used for
+    semantic search and retrieval-augmented generation.
+
+8.  What is Retrieval-Augmented Generation (RAG)? RAG is a pattern in
+    which an application retrieves relevant information from a knowledge
+    source and supplies it to a language model before generating an
+    answer. This can make answers more grounded in the supplied
+    documents.
+
+9.  A simple document-loading workflow A typical workflow is: choose a
+    file, load it with the matching document loader, inspect the
+    returned Document objects, split long content into chunks, create
+    embeddings, store vectors in a vector database, retrieve relevant
+    chunks, and pass them to a language model.
+
+10. Practice questions
+
+11. What is the purpose of a document loader?
+
+12. What is the difference between page_content and metadata?
+
+13. Why do we split long documents into chunks?
+
+14. What information can PDF metadata contain?
+
+15. How can loaded documents be used in a RAG application?
